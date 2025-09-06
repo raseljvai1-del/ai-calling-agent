@@ -12,6 +12,8 @@ from pydantic import BaseModel
 from twilio.rest import Client
 from twilio.twiml.voice_response import Connect, VoiceResponse
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 
